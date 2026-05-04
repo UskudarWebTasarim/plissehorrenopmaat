@@ -38,7 +38,7 @@ export default function Products({ lang }: ProductsProps) {
               </div>
 
               {/* Product Name */}
-              <h3 className="text-xl font-bold text-secondary mb-2">
+              <h3 className="text-xl font-bold text-secondary mb-2" title={`${product.name} - ${lang === 'nl' ? 'Hollanda plisse sineklik en insectenwering' : 'Hollanda plisse sineklik ve böcek koruma'}`}>
                 {product.name}
               </h3>
 

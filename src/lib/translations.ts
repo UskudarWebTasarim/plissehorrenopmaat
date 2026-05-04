@@ -3,7 +3,7 @@ export type Language = 'nl' | 'tr';
 export const translations = {
   nl: {
     hero: {
-      title: "Plissé Horren op Maat",
+      title: "Plissé Horren op Maat | Hollanda Sineklik | Avusturya Plisse Perde",
       subtitle: "Premium kwaliteit horren en perde systemen voor uw woning",
       cta: "Vraag Gratis Offerte Aan",
     },
@@ -30,7 +30,7 @@ export const translations = {
   },
   tr: {
     hero: {
-      title: "Plissé Horren op Maat",
+      title: "Plissé Horren op Maat | Hollanda Sineklik | Avusturya Plisse Perde",
       subtitle: "Eviniz için premium kalite sineklik ve perde sistemleri",
       cta: "Ücretsiz Teklif Alın",
     },

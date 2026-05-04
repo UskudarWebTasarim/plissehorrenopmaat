@@ -22,34 +22,34 @@ export default function Experience({ lang }: ExperienceProps) {
   const expertise = lang === 'nl' ? [
     {
       title: 'Productie',
-      description: 'Moderne fabriek met geavanceerde technologie',
-      items: ['Automatische productielijnen', 'Kwaliteitscontrole', 'Snelle levering'],
+      description: 'Onze geavanceerde productiefaciliteit in Türkiye is uitgerust met state-of-the-art technologie en geautomatiseerde productielijnen die zorgen voor consistente kwaliteit en efficiëntie. Elke horren en perde wordt met de grootste precisie vervaardigd, ondergaat strikte kwaliteitscontroles, en voldoet aan alle Europese normen en certificeringen.',
+      items: ['Automatische productielijnen', 'Strikte kwaliteitscontrole', 'Snelle levering door heel Europa', 'ISO 9001 gecertificeerd', 'Duurzame productieprocessen'],
     },
     {
       title: 'Montage',
-      description: 'Gecertificeerde monteurs',
-      items: ['Professionele installatie', 'Garantie op montage', 'Service na verkoop'],
+      description: 'Ons team van gecertificeerde monteurs heeft jarenlange ervaring in de installatie van horren en perdesystemen. Ze zorgen voor professionele installatie met minimale verstoring van uw dagelijks leven, en bieden uitgebreide garanties en nazorg om ervoor te zorgen dat uw systemen perfect blijven functioneren gedurende hun volledige levensduur.',
+      items: ['Professionele installatie', 'Garantie op montage', 'Service na verkoop', 'Gecertificeerde monteurs', 'Onderhoudstips en advies'],
     },
     {
       title: 'Onderzoek & Ontwikkeling',
-      description: 'Continu innoveren',
-      items: ['Nieuwe materialen', 'Verbeterde mechanismen', 'Eco-vriendelijke oplossingen'],
+      description: 'Onze R&D-afdeling werkt continu aan innovaties om onze producten te verbeteren en nieuwe oplossingen te ontwikkelen voor de veranderende behoeften van onze klanten. We investeren in nieuwe materialen, verbeterde mechanismen en milieuvriendelijke productieprocessen om duurzame en hoogwaardige producten te leveren die voldoen aan de strengste Europese normen.',
+      items: ['Nieuwe materialen', 'Verbeterde mechanismen', 'Eco-vriendelijke oplossingen', 'Continu innovatieproces', 'Marktonderzoek en analyse'],
     },
   ] : [
     {
       title: 'Üretim',
-      description: 'Gelişmiş teknoloji ile modern fabrika',
-      items: ['Otomatik üretim hatları', 'Kalite kontrol', 'Hızlı teslimat'],
+      description: 'Türkiye\'deki gelişmiş üretim tesisimiz son teknoloji ve otomatik üretim hatları ile donatılmıştır, tutarlı kalite ve verimlilik sağlar. Her sineklik ve perde en yüksek hassasiyetle üretilir, sıkı kalite kontrollerinden geçer ve tüm Avrupa normlarına ve sertifikalarına uyar.',
+      items: ['Otomatik üretim hatları', 'Sıkı kalite kontrol', 'Tüm Avrupa\'ya hızlı teslimat', 'ISO 9001 sertifikalı', 'Sürdürülebilir üretim süreçleri'],
     },
     {
       title: 'Montaj',
-      description: 'Sertifikalı montörler',
-      items: ['Profesyonel kurulum', 'Montaj garantisi', 'Satış sonrası hizmet'],
+      description: 'Sertifikalı montör ekibimiz, sineklik ve perde sistemlerinin kurulumunda yılların deneyimine sahiptir. Günlük hayatınızı en az etkileyerek profesyonel kurulum sağlarlar ve sistemlerinizin tam ömür boyu mükemmel çalışmasını sağlamak için kapsamlı garantiler ve satış sonrası hizmet sunarlar.',
+      items: ['Profesyonel kurulum', 'Montaj garantisi', 'Satış sonrası hizmet', 'Sertifikalı montörler', 'Bakım ipuçları ve tavsiyeler'],
     },
     {
       title: 'Ar-Ge',
-      description: 'Sürekli yenilik',
-      items: ['Yeni malzemeler', 'Geliştirilmiş mekanizmalar', 'Çevre dostu çözümler'],
+      description: 'Ar-Ge departmanımız, ürünlerimizi sürekli iyileştirmek ve müşterilerimizin değişen ihtiyaçları için yeni çözümler geliştirmek için sürekli çalışır. En sıkı Avrupa normlarına uyan sürdürülebilir ve yüksek kaliteli ürünler sunmak için yeni malzemeler, geliştirilmiş mekanizmalar ve çevre dostu üretim süreçlerine yatırım yapıyoruz.',
+      items: ['Yeni malzemeler', 'Geliştirilmiş mekanizmalar', 'Çevre dostu çözümler', 'Sürekli yenilik süreci', 'Pazar araştırması ve analizi'],
     },
   ];
 
@@ -61,10 +61,15 @@ export default function Experience({ lang }: ExperienceProps) {
           <h2 className="text-3xl sm:text-4xl font-bold text-secondary mb-4">
             {lang === 'nl' ? 'Onze Ervaring & Expertise' : 'Deneyim ve Uzmanlık'}
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-4">
             {lang === 'nl'
               ? 'Meer dan 15 jaar ervaring in de horren- en perde industrie'
               : 'Sineklik ve perde endüstrisinde 15 yıldan fazla deneyim'}
+          </p>
+          <p className="text-lg text-gray-500 max-w-3xl mx-auto">
+            {lang === 'nl'
+              ? 'Met een toegewijd team van professionals en een modern productiecentrum leveren wij hoogwaardige producten die voldoen aan de strengste Europese normen. Onze uitgebreide ervaring stelt ons in staat om op maat gemaakte oplossingen te bieden die perfect voldoen aan de unieke behoeften van elke klant.'
+              : 'Profesyonel ekibimiz ve modern üretim merkezimiz ile en sıkı Avrupa normlarını karşılayan yüksek kaliteli ürünler sunuyoruz. Kapsamlı deneyimimiz, her müşterinin benzersiz ihtiyaçlarına mükemmel uyan ölçüye özel çözümler sunmamızı sağlıyor.'}
           </p>
         </div>
 

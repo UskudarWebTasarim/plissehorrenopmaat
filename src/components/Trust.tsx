@@ -21,33 +21,33 @@ export default function Trust({ lang }: TrustProps) {
     {
       name: 'Jan de Vries',
       location: 'Amsterdam',
-      text: 'Uitstekende kwaliteit en snelle levering. Zeer tevreden!',
+      text: 'Uitstekende kwaliteit en snelle levering. De plisse horren passen perfect en de installatie was professioneel uitgevoerd. Zeer tevreden met zowel het product als de service. Zeker aan te raden voor iedereen die op zoek is naar hoogwaardige insectenwering.',
     },
     {
       name: 'Maria Gonzalez',
       location: 'Rotterdam',
-      text: 'Professionele installatie en geweldige service. Aanrader!',
+      text: 'Professionele installatie en geweldige service. Het team was punctueel, vriendelijk en zeer deskundig. De jaluzien zien er prachtig uit en werken perfect. De prijs-kwaliteitverhouding is uitstekend. Absoluut een aanrader!',
     },
     {
       name: 'Peter Jansen',
       location: 'Utrecht',
-      text: 'Beste horren die ik ooit heb gekocht. Top prijs-kwaliteit.',
+      text: 'Beste horren die ik ooit heb gekocht. Top prijs-kwaliteit. De zip screens zijn windbestendig en de honeycomb gordijnen bieden geweldige isolatie. De nazorg was ook uitstekend. Ik zal zeker terugkomen voor mijn volgende project.',
     },
   ] : [
     {
       name: 'Ahmet Yılmaz',
       location: 'Amsterdam',
-      text: 'Mükemmel kalite ve hızlı teslimat. Çok memnunum!',
+      text: 'Mükemmel kalite ve hızlı teslimat. Plise sineklikler mükemmel uyuyor ve kurulum profesyonelce yapıldı. Hem ürün hem hizmetten çok memnunum. Yüksek kaliteli böcek koruması arayan herkese kesinlikle tavsiye ederim.',
     },
     {
       name: 'Ayşe Demir',
       location: 'Rotterdam',
-      text: 'Profesyonel kurulum ve harika hizmet. Kesinlikle tavsiye ederim!',
+      text: 'Profesyonel kurulum ve harika hizmet. Ekip zamanında, dost canlısısı ve çok uzmandı. Jaluzi perdeler harika görünüyor ve mükemmel çalışıyor. Fiyat-performans oranı mükemmel. Kesinlikle tavsiye ederim!',
     },
     {
       name: 'Mehmet Kaya',
       location: 'Utrecht',
-      text: 'Şimdiye kadar aldığım en iyi sineklikler. Fiyat-performans harika.',
+      text: 'Şimdiye kadar aldığım en iyi sineklikler. Fiyat-performans harika. Zip perdeler rüzgar dayanıklı ve honeycomb perdeler harika yalıtım sunuyor. Satış sonrası hizmet de mükemmel. Sonraki projem için kesinlikle tekrar geleceğim.',
     },
   ];
 
@@ -59,10 +59,15 @@ export default function Trust({ lang }: TrustProps) {
           <h2 className="text-3xl sm:text-4xl font-bold text-secondary mb-4">
             {lang === 'nl' ? 'Waarom Kiezen Voor Ons?' : 'Neden Bizi Seçmelisiniz?'}
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-4">
             {lang === 'nl'
               ? 'Gecertificeerde kwaliteit en betrouwbare service'
               : 'Sertifikalı kalite ve güvenilir hizmet'}
+          </p>
+          <p className="text-lg text-gray-500 max-w-3xl mx-auto">
+            {lang === 'nl'
+              ? 'Onze producten voldoen aan alle Europese normen en worden geleverd met uitgebreide garanties en professionele installatie. Wij streven naar 100% klanttevredenheid door middel van hoogwaardige producten, uitstekende service en continue innovatie.'
+              : 'Ürünlerimiz tüm Avrupa normlarına uyar ve kapsamlı garantiler ile profesyonel kurulum ile teslim edilir. Yüksek kaliteli ürünler, mükemmel hizmet ve sürekli yenilik ile %100 müşteri memnuniyeti hedefliyoruz.'}
           </p>
         </div>
 

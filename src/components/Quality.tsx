@@ -10,34 +10,34 @@ export default function Quality({ lang }: QualityProps) {
   const materials = lang === 'nl' ? [
     {
       name: 'Aluminium',
-      description: 'Hoogwaardig aluminium voor duurzaamheid',
-      properties: ['Roestbestendig', 'Lichtgewicht', 'Onderhoudsarm'],
+      description: 'Hoogwaardig aluminium voor duurzaamheid en sterkte. Onze aluminium profielen zijn bestand tegen corrosie en extreme weersomstandigheden, wat zorgt voor een lange levensduur van uw horren en perdes zonder roestvorming of vervorming.',
+      properties: ['Roestbestendig', 'Lichtgewicht', 'Onderhoudsarm', 'Weerbestendig', 'Milieuvriendelijk recyclebaar'],
     },
     {
       name: 'Polyester Gaas',
-      description: 'Fijnmazig gaas voor optimale bescherming',
-      properties: ['Insectenwerend', 'Luchtdoorlatend', 'Transparant'],
+      description: 'Fijnmazig gaas voor optimale bescherming tegen insecten. Het polyester gaas is UV-bestendig, scheurt niet gemakkelijk en behoudt zijn vorm en transparantie gedurende jarenlang gebruik, waardoor u kunt genieten van frisse lucht zonder insecten.',
+      properties: ['Insectenwerend', 'Luchtdoorlatend', 'Transparant', 'UV-bestendig', 'Scheurbestendig'],
     },
     {
       name: 'Staal',
-      description: 'Versterkte stalen componenten',
-      properties: ['Extra sterk', 'Bestendig', 'Langdurig'],
+      description: 'Versterkte stalen componenten voor extra stevigheid en betrouwbaarheid. De stalen onderdelen zijn thermisch behandeld voor maximale sterkte en duurzaamheid, en zijn bestand tegen zware belasting en frequente gebruik zonder slijtage of vervorming.',
+      properties: ['Extra sterk', 'Bestendig', 'Langdurig', 'Thermisch behandeld', 'Slijtvast'],
     },
   ] : [
     {
       name: 'Alüminyum',
-      description: 'Dayanıklılık için yüksek kaliteli alüminyum',
-      properties: ['Paslanmaz', 'Hafif', 'Az bakım gerektirir'],
+      description: 'Dayanıklılık ve güç için yüksek kaliteli alüminyum. Alüminyum profillerimiz korozyona ve aşırı hava koşullarına karşı dayanıklıdır, sineklik ve perdelerinizin paslanma veya deformasyon olmadan uzun ömür sağlar.',
+      properties: ['Paslanmaz', 'Hafif', 'Az bakım gerektirir', 'Hava koşullarına dayanıklı', 'Çevre dostu geri dönüştürülebilir'],
     },
     {
       name: 'Poliester File',
-      description: 'Optimum koruma için ince gözlü file',
-      properties: ['Böcek koruması', 'Hava geçirgen', 'Şeffaf'],
+      description: 'Böceklere karşı optimum koruma için ince gözlü file. Polyester file UV dayanıklıdır, kolay yırtılmaz ve yıllarca kullanım boyunca şeklini ve şeffaflığını korur, böcek olmadan taze hava keyfi sağlar.',
+      properties: ['Böcek koruması', 'Hava geçirgen', 'Şeffaf', 'UV dayanıklı', 'Yırtılmaz'],
     },
     {
       name: 'Çelik',
-      description: 'Güçlendirilmiş çelik bileşenler',
-      properties: ['Ekstra güçlü', 'Dayanıklı', 'Uzun ömürlü'],
+      description: 'Ekstra sağlamlık ve güvenilirlik için güçlendirilmiş çelik bileşenler. Çelik parçalar maksimum güç ve dayanıklılık için termal olarak işlenmiştir, ağır yüklere ve sık kullanıma karşı dayanıklıdır, aşınma veya deformasyon olmaz.',
+      properties: ['Ekstra güçlü', 'Dayanıklı', 'Uzun ömürlü', 'Termal işlemli', 'Aşınmaya dayanıklı'],
     },
   ];
 
@@ -61,10 +61,15 @@ export default function Quality({ lang }: QualityProps) {
           <h2 className="text-3xl sm:text-4xl font-bold text-secondary mb-4">
             {lang === 'nl' ? 'Productkwaliteit & Materialen' : 'Ürün Kalitesi ve Malzemeler'}
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-4">
             {lang === 'nl'
               ? 'Alleen de beste materialen voor langdurige prestaties'
               : 'Uzun ömürlü performans için en iyi malzemeler'}
+          </p>
+          <p className="text-lg text-gray-500 max-w-3xl mx-auto">
+            {lang === 'nl'
+              ? 'Onze producten worden vervaardigd met de hoogste kwaliteit materialen die voldoen aan alle Europese normen. Elke ondergaat strikte kwaliteitscontroles om duurzaamheid en prestaties te garanderen. Wij gebruiken alleen gecertificeerde materialen van betrouwbare leveranciers.'
+              : 'Ürünlerimiz tüm Avrupa normlarını karşılayan en yüksek kaliteli malzemelerle üretilir. Dayanıklılık ve performansı garanti etmek için her ürün sıkı kalite kontrollerinden geçer. Sadece güvenilir tedarikçilerden sertifikalı malzemeler kullanıyoruz.'}
           </p>
         </div>
 

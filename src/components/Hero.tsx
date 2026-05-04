@@ -36,8 +36,17 @@ export default function Hero({ lang }: HeroProps) {
             </h1>
 
             {/* Subtitle */}
-            <p className="text-xl text-gray-600 leading-relaxed">
-              {t.hero.subtitle}
+            <p className="text-xl text-gray-600 leading-relaxed mb-6">
+              {lang === 'nl'
+                ? 'Ontdek onze hoogwaardige plisse horren, jaluzien perden en zip screens die perfect passen bij uw levensstijl. Wij bieden maatwerkoplossingen die uw wooncomfort aanzienlijk verbeteren.'
+                : 'Yüksek kaliteli plisse sineklikler, jaluzi perdeler ve zip perdelerimizi keşfedin. Yaşam tarzınıza mükemmel uyum sağlayan ölçüye özel çözümler sunuyoruz.'}
+            </p>
+
+            {/* Extended Description */}
+            <p className="text-lg text-gray-500 leading-relaxed mb-8">
+              {lang === 'nl'
+                ? 'Met meer dan 15 jaar ervaring in de horren- en perde industrie leveren wij producten van uitzonderlijke kwaliteit die voldoen aan de strengste Europese normen. Onze moderne productiefaciliteit in Türkiye zorgt voor snelle levering naar heel Europa, met een uitgebreid netwerk van gecertificeerde monteurs voor professionele installatie.'
+                : 'Sineklik ve perde endüstrisinde 15 yılı aşkın deneyimimizle, en sıkı Avrupa normlarını karşılayan olağanüstü kalitede ürünler sunuyoruz. Türkiye\'deki modern üretim tesisimiz, Avrupa genelinde hızlı teslimat sağlarken, profesyonel kurulum için sertifikalı montör ağımızla hizmet veriyoruz.'}
             </p>
 
             {/* Features */}

@@ -17,10 +17,15 @@ export default function CTA({ lang }: CTAProps) {
             ? 'Klaar om uw huis te transformeren?'
             : 'Evinizi dönüştürmeye hazır mısınız?'}
         </h2>
-        <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+        <p className="text-xl text-white/90 mb-4 max-w-2xl mx-auto">
           {lang === 'nl'
             ? 'Neem vandaag nog contact met ons op voor een gratis offerte en ontdek hoe wij uw leefruimte kunnen verbeteren.'
             : 'Ücretsiz teklif için bugün bizimle iletişime geçin ve yaşam alanınızı nasıl iyileştirebileceğimizi keşfedin.'}
+        </p>
+        <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
+          {lang === 'nl'
+            ? 'Onze experts staan klaar om u te adviseren over de beste oplossingen voor uw specifieke situatie. Met meer dan 15 jaar ervaring en duizenden tevreden klanten, zijn wij uw betrouwbare partner voor hoogwaardige horren en perdesystemen.'
+            : 'Uzmanlarımız durumunuz için en iyi çözümler hakkında tavsiye vermek için hazır. 15 yılı aşkın deneyim ve binlerce mutlu müşteri ile yüksek kaliteli sineklik ve perde sistemleri için güvenilir ortağınızız.'}
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a

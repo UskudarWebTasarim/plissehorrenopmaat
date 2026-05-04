@@ -23,8 +23,8 @@ export default function Footer({ lang }: FooterProps) {
             </div>
             <p className="text-gray-300 mb-4">
               {lang === 'nl'
-                ? 'Premium horren en perde systemen voor uw woning. Geproduceerd in Türkiye, geleverd in heel Europa.'
-                : 'Eviniz için premium sineklik ve perde sistemleri. Türkiye\'de üretilir, tüm Avrupa\'ya teslim edilir.'}
+                ? 'Premium horren en perde systemen voor uw woning. Geproduceerd in Türkiye met de hoogste Europese standaarden, geleverd in heel Europa met professionele installatie en uitgebreide garantie.'
+                : 'Eviniz için premium sineklik ve perde sistemleri. En yüksek Avrupa standartlarında Türkiye\'de üretilir, tüm Avrupa\'ya profesyonel kurulum ve kapsamlı garanti ile teslim edilir.'}
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/FenetreSystems/" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-primary transition-colors">

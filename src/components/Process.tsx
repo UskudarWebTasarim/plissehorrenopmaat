@@ -11,54 +11,54 @@ export default function Process({ lang }: ProcessProps) {
     {
       step: '01',
       title: 'Offerte Aanvragen',
-      description: 'Neem contact op voor een gratis offerte',
+      description: 'Neem contact op via WhatsApp of telefoon voor een gratis en vrijblijvende offerte. Onze specialisten luisteren naar uw specifieke wensen en geven deskundig advies over de beste oplossingen voor uw situatie.',
     },
     {
       step: '02',
       title: 'Opmeten',
-      description: 'Onze experts komen langs voor nauwkeurige metingen',
+      description: 'Onze gecertificeerde experts komen langs op een moment dat u schikt om nauwkeurige metingen uit te voeren. Ze analyseren uw ramen en deuren en adviseren over de meest geschikte systemen.',
     },
     {
       step: '03',
       title: 'Productie',
-      description: 'Uw horren worden op maat gemaakt in onze fabriek',
+      description: 'Uw horren en perdes worden op maat gemaakt in onze moderne fabriek in Türkiye. Elke product ondergaat strikte kwaliteitscontroles om ervoor te zorgen dat het voldoet aan de hoogste normen.',
     },
     {
       step: '04',
       title: 'Levering & Montage',
-      description: 'Professionele installatie door onze gecertificeerde monteurs',
+      description: 'Professionele installatie door onze gecertificeerde monteurs die ervaring hebben met alle types ramen en deuren. Ze zorgen voor een nette installatie met minimale verstoring en geven u een uitgebreide uitleg over het gebruik en onderhoud.',
     },
   ] : [
     {
       step: '01',
       title: 'Teklif İste',
-      description: 'Ücretsiz teklif için bizimle iletişime geçin',
+      description: 'WhatsApp veya telefon ile ücretsiz ve bağlayıcı olmayan teklif için bizimle iletişime geçin. Uzmanlarımız özel isteklerinizi dinler ve durumunuz için en iyi çözümler hakkında profesyonel tavsiye verir.',
     },
     {
       step: '02',
       title: 'Ölçü Alma',
-      description: 'Uzmanlarımız hassas ölçüler için gelip incelemeler yapar',
+      description: 'Sertifikalı uzmanlarımız size uygun bir zamanda gelip hassas ölçümler yaparlar. Pencerelerinizi ve kapılarınızı analiz ederler ve en uygun sistemler hakkında tavsiyelerde bulunurlar.',
     },
     {
       step: '03',
       title: 'Üretim',
-      description: 'Sineklikleriniz fabrikamızda ölçüye özel üretilir',
+      description: 'Sineklikleriniz ve perdeleriniz Türkiye\'deki modern fabrikamızda ölçüye özel olarak üretilir. Her ürün en yüksek standartlara uymasını sağlamak için sıkı kalite kontrollerinden geçer.',
     },
     {
       step: '04',
       title: 'Teslimat ve Montaj',
-      description: 'Sertifikalı montörlerimiz tarafından profesyonel kurulum',
+      description: 'Tüm pencere ve kapı türlerinde deneyimli sertifikalı montörlerimiz tarafından profesyonel kurulum. Temiz kurulum ve minimum rahatsızlık sağlarlar, kullanım ve bakım hakkında kapsamlı açıklama verirler.',
     },
   ];
 
   const pricing = lang === 'nl' ? [
-    { type: 'Plisse Sineklik', price: 'Vanaf €45/m²', features: ['Standaard maten', 'Basic installatie'] },
-    { type: 'Jaluzi Perde', price: 'Vanaf €65/m²', features: ['Verschillende kleuren', 'Motoroptie'] },
-    { type: 'Zip Perde', price: 'Vanaf €85/m²', features: ['Windbestendig', 'UV-bescherming'] },
+    { type: 'Plisse Sineklik', price: 'Vanaf €45/m²', features: ['Standaard maten beschikbaar', 'Professionele installatie inbegrepen', '5 jaar productgarantie', 'Hoogwaardig aluminium frame', 'Fijnmazig polyester gaas'] },
+    { type: 'Jaluzi Perde', price: 'Vanaf €65/m²', features: ['Verschillende kleuren beschikbaar', 'Motoroptie mogelijk', 'Precisie lichtregeling', 'Vochtbestendig materiaal', 'Onderhoudsarm'] },
+    { type: 'Zip Perde', price: 'Vanaf €85/m²', features: ['Windbestendig tot 130 km/u', 'UV-bescherming voor meubels', 'Waterafstotend', 'Duurzaam gaas', 'Automatische bediening mogelijk'] },
   ] : [
-    { type: 'Plise Sineklik', price: '€45/m²\'den başlayan', features: ['Standart ölçüler', 'Temel kurulum'] },
-    { type: 'Jaluzi Perde', price: '€65/m²\'den başlayan', features: ['Çeşitli renkler', 'Motor seçeneği'] },
-    { type: 'Zip Perde', price: '€85/m²\'den başlayan', features: ['Rüzgar dayanıklı', 'UV koruması'] },
+    { type: 'Plise Sineklik', price: '€45/m²\'den başlayan', features: ['Standart ölçüler mevcut', 'Profesyonel kurulum dahil', '5 yıl ürün garantisi', 'Yüksek kaliteli alüminyum çerçeve', 'İnce gözlü polyester file'] },
+    { type: 'Jaluzi Perde', price: '€65/m²\'den başlayan', features: ['Çeşitli renkler mevcut', 'Motor seçeneği mümkün', 'Hassas ışık kontrolü', 'Nem dayanıklı malzeme', 'Az bakım gerektirir'] },
+    { type: 'Zip Perde', price: '€85/m²\'den başlayan', features: ['130 km/saate kadar rüzgar dayanıklı', 'Mobilyalar için UV koruması', 'Su geçirmez', 'Dayanıklı file', 'Otomatik kullanım mümkün'] },
   ];
 
   return (

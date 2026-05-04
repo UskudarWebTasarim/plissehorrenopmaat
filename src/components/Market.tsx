@@ -83,10 +83,15 @@ export default function Market({ lang }: MarketProps) {
           <h2 className="text-3xl sm:text-4xl font-bold text-secondary mb-4">
             {lang === 'nl' ? 'Huidige Markten' : 'Hedef Pazarlar'}
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-4">
             {lang === 'nl'
               ? 'Wij leveren aan heel Europa met snelle en betrouwbare service'
               : 'Hızlı ve güvenilir hizmetle tüm Avrupa\'ya teslimat'}
+          </p>
+          <p className="text-lg text-gray-500 max-w-3xl mx-auto">
+            {lang === 'nl'
+              ? 'Met een uitgebreid distributienetwerk in heel Europa leveren wij onze hoogwaardige producten tijdig en efficiënt. Onze logistiek partners zorgen voor professionele afhandeling en tijdige levering, zodat u kunt vertrouwen op een naadloze ervaring van bestelling tot installatie.'
+              : 'Tüm Avrupa\'da geniş bir dağıtım ağımız ile yüksek kaliteli ürünlerimizi zamanında ve verimli bir şekilde teslim ediyoruz. Lojistik partnerlerimiz profesyonel işleme ve zamanında teslimat sağlar, siparişten kuruluza kadar sorunsuz bir deneyime güvenebilirsiniz.'}
           </p>
         </div>
 
